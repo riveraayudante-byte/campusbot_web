@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBot – Simulador</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>CampusBot – Simulador Oficial</h1>
+        <p>Asistente escolar inteligente para instituciones educativas</p>
+    </header>
+
+    <!-- SECCIÓN DEL PROBLEMA -->
+    <section class="section problem">
+        <h2>Problema Actual en la Institución</h2>
+        <p>
+            Los estudiantes reciben información dispersa mediante WhatsApp, Facebook y mensajes no oficiales.
+            Esto provoca confusión, filas en ventanilla, saturación de personal administrativo y pérdida de avisos importantes.
+        </p>
+        <p>
+            En esta simulación verás primero el problema... y luego cómo CampusBot lo soluciona.
+        </p>
+
+        <div class="problem-box">
+            <div class="bubble user">¿Cuándo son las reinscripciones? Nadie responde 😭</div>
+            <div class="bubble chaos">Mensaje eliminado</div>
+            <div class="bubble chaos">ALGUIEN TIENE LOS HORARIOS??</div>
+            <div class="bubble user">Profe no vi el aviso, ¿ya pasó la fecha?</div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DEL CHATBOT -->
+    <section class="section chatbot">
+        <h2>CampusBot en Acción</h2>
+        <p>Interactúa con este simulador del ChatBot institucional.</p>
+
+        <div class="chat-container" id="chat">
+            <div class="bot-msg">Hola 👋 Soy <b>CampusBot</b>, tu asistente escolar. ¿En qué puedo ayudarte?</div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Escribe tu pregunta aquí...">
+            <button onclick="sendMessage()">Enviar</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN RESULTADOS -->
+    <section class="section results">
+        <h2>Resultados del Uso de CampusBot</h2>
+        <ul>
+            <li>📌 Reducción del 70% en consultas repetitivas.</li>
+            <li>📌 Información centralizada y actualizada 24/7.</li>
+            <li>📌 Menos filas y menos saturación en ventanillas.</li>
+            <li>📌 Comunicación clara y profesional.</li>
+        </ul>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
